@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Auto BCC Me (Gmail)",
+  "version": "1.0.0",
+  "description": "Automatically adds your own address to the Bcc field of every email you compose, reply to, or forward in Gmail.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://mail.google.com/*"],
+  "action": {
+    "default_title": "Auto BCC Me",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

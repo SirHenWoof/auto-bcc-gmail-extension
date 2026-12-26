@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font: 13px system-ui, sans-serif; width: 280px; margin: 0; padding: 14px; color: #202124; }
+    h1 { font-size: 15px; margin: 0 0 12px; }
+    label.row { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; cursor: pointer; }
+    .field label { display: block; font-weight: 600; margin-bottom: 4px; }
+    input[type=email] { width: 100%; box-sizing: border-box; padding: 6px 8px; border: 1px solid #dadce0; border-radius: 6px; font: inherit; }
+    .hint { color: #5f6368; font-size: 12px; margin-top: 4px; }
+    #status { color: #188038; font-size: 12px; height: 14px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Auto BCC Me</h1>
+  <label class="row"><input type="checkbox" id="enabled"> Automatically Bcc me in Gmail</label>
+  <div class="field">
+    <label for="email">Bcc address</label>
+    <input type="email" id="email" placeholder="Auto-detect (the Gmail account you're in)">
+    <div class="hint">Leave blank to Bcc whichever Gmail account you're sending from.</div>
+  </div>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

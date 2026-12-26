@@ -1,0 +1,4 @@
+# Local backups stay on this Mac; git history replaces them
+backups/
+.DS_Store
+.claude/

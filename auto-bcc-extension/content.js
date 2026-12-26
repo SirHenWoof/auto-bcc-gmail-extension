@@ -29,8 +29,11 @@
       document.title.match(/ - ([^\s<>]+@[^\s<>]+) - [^-]*$/)?.[1];
   }
 
+  // Only Gmail's message editor. Gemini's "Describe your message" prompt is
+  // also a contenteditable textbox, but has none of these markers. Counting it
+  // made composeRoot() see two editors in one window and skip the compose.
   const BODY = [
-    'div[contenteditable="true"][role="textbox"]', 'div[contenteditable="true"][g_editable="true"]',
+    'div[contenteditable="true"][g_editable="true"]',
     'div.editable[contenteditable="true"]', 'div[contenteditable="true"][aria-label*="Message Body" i]',
   ].join(',');
   const BCC = [

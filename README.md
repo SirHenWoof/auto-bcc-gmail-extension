@@ -18,3 +18,6 @@ See [`auto-bcc-extension/README.md`](auto-bcc-extension/README.md) for usage and
 
 ## Limitations
 It works by reading Gmail's page structure, which Google can change at any time. It has been tested in English-language Gmail in Chrome.
+
+## License
+[MIT](LICENSE) © 2026 Henry Fradin
